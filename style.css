@@ -30,3 +30,4 @@ button.pr{background:var(--ac);color:var(--on);border-color:var(--ac);margin-top
 #nav button span{font-size:20px}
 #nav .on{color:var(--ac)}
 :focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+@media print{#nav,.np{display:none!important}body{background:#fff;color:#000}main{padding:0}}
