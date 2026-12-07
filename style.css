@@ -31,3 +31,4 @@ button.pr{background:var(--ac);color:var(--on);border-color:var(--ac);margin-top
 #nav .on{color:var(--ac)}
 :focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 @media print{#nav,.np{display:none!important}body{background:#fff;color:#000}main{padding:0}}
+.bar{height:5px;background:var(--bd);border-radius:var(--r);overflow:hidden;margin-top:3px}.bar i{display:block;height:100%;background:var(--ac)}.row label{flex:1;min-width:0}
