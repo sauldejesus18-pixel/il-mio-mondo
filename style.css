@@ -32,3 +32,15 @@ button.pr{background:var(--ac);color:var(--on);border-color:var(--ac);margin-top
 :focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 @media print{#nav,.np{display:none!important}body{background:#fff;color:#000}main{padding:0}}
 .bar{height:5px;background:var(--bd);border-radius:var(--r);overflow:hidden;margin-top:3px}.bar i{display:block;height:100%;background:var(--ac)}.row label{flex:1;min-width:0}
+html,body{overscroll-behavior-y:none}
+.hs{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}.hs .chip{white-space:nowrap}
+.st>:first-child{grid-column:auto!important}
+[data-hs=a] .g{grid-template-columns:repeat(2,1fr)}
+[data-hs=a] .g>:first-child{grid-column:span 2}
+[data-hs=a] .g>:first-child .im{aspect-ratio:16/9}
+[data-hs=b] .g{grid-template-columns:1fr}
+[data-hs=b] .cv{display:grid;grid-template-columns:56px 1fr;column-gap:12px;align-items:center}
+[data-hs=b] .cv .im{grid-row:1/5;width:56px;font-size:20px}
+[data-hs=c] h2{font-family:var(--ft);text-transform:uppercase;border-bottom:var(--bw) solid var(--ac);padding-bottom:4px}
+[data-hs=c] #v .g,[data-hs=c] .bx{border:var(--bw) solid var(--bd);border-radius:var(--r);background:var(--cd);padding:10px}
+#nav{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
